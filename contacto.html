@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto – Comunidad Hollow Knight</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+      <div class="container">
+        <a class="navbar-brand">
+          <img src="logo_hollow_knight.png" alt="Logo Hollow Knight" class="center-logo" style="height:40px;">
+        </a>
+        <div class="">
+          <img src="Icono.png" alt="Personaje Hollow Knight" class="center-logo" style="height:40px;">
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarButtons" aria-controls="navbarButtons" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarButtons">
+          <div class="btn-group" role="group" aria-label="Botones de navegación">
+            <a href="index.html" class="btn btn-outline-info">Inicio</a>
+            <a href="about.html" class="btn btn-outline-info">¿Quiénes Somos?</a>
+            <a href="contacto.html" class="btn btn-outline-info">Contáctanos</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    
+
+      <div class="formulario-contacto mb-5">
+        <h2>Formulario de contacto</h2>
+        <form id="formulario-contacto" action="#" method="post" class="mt-3">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="correo" class="form-label">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="mensaje" class="form-label">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" class="form-control" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-outline-primary">Enviar</button>
+        </form>
+        <div id="mensaje-confirmacion" class="mt-3 text-success fw-bold"></div>
+      </div>
+      <div class="contact-section bg-dark text-light p-4 rounded">
+      <h1 class="mb-4">Contacto – Comunidad Hollow Knight</h1>
+
+  
+
+        <div class="info-contacto row mt-4">
+          <div class="col-md-6 mb-4">
+            <h2>Teléfonos</h2>
+            <p><strong>Principal:</strong> +322 123 456</p>
+            <p><strong>Eventos:</strong> +343 654 321</p>
+          </div>
+          <div class="col-md-6 mb-4">
+            <h2>¿Dónde estamos?</h2>
+            <p><em>Horario: Lunes a Viernes, de 10:00 a 18:00 (COL)</em></p>
+            <p>Aunque Hallownest esté bajo tierra, nosotros estamos en todas partes. Participamos en foros, streams y eventos online.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-contenido bg-dark text-light py-4 mt-auto">
+    <div class="container text-center">
+      <p>&copy; 2025 Hollow Knight. Todos los derechos reservados.</p>
+      <div class="d-flex justify-content-center gap-4 mb-3 lista-autores flex-wrap">
+        <p>Andrés Alfonso</p>
+        <p>Laura Báez</p>
+        <p>Sergio González</p>
+        <p>Natalia Guzmán</p>
+        <p>Nataly Ochoa</p>
+      </div>
+      <div class="datos mb-3">
+        <h3>HOLLOW KNIGHT</h3>
+        <p>hollow.knight@correo.com</p>
+      </div>
+      <ul class="redes-sociales list-inline">
+        <li class="list-inline-item"><a href="#"><i class="fa-brands fa-facebook fa-lg"></i></a></li>
+        <li class="list-inline-item"><a href="#"><i class="fa-brands fa-square-instagram fa-lg"></i></a></li>
+        <li class="list-inline-item"><a href="#"><i class="fa-brands fa-square-whatsapp fa-lg"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle con Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

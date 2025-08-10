@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('https://images2.alphacoders.com/806/806254.jpg');
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+.navbar {
+  background-color: #1c1c1c !important;
+  padding: 10px 20px !important;
+}
+
+.btn-primary {
+  background-color: #3d3d3d !important;
+  border: none !important;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  color: white !important;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: #505050 !important;
+  color: white !important;
+}
+
+main.container {
+  padding-top: 6rem; 
+  max-width: 900px;
+  margin: 0 auto;
+  background: linear-gradient(to right, rgba(0,0,0,0.85) 0%, rgba(13,13,13,1) 100%);
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  color: #eee;
+}
+
+.quienes-somos {
+  padding: 2rem;
+  background-color: transparent;
+}
+
+.equipo .miembro {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.footer-contenido {
+  background-image: url('https://images.gog-statics.com/0f8f8798c4512cc9aa1881a1f8672bc9598c7afb523e0e6120223d3dc697ddfe.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(0,0,0,0.6);
+  background-blend-mode: overlay;
+  color: white;
+}
+
+footer p, footer .datos h3, footer .datos p {
+  margin: 0.5rem 0;
+}
+
+.redes-sociales {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.redes-sociales a {
+  color: #9cc9ff;
+  font-size: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.redes-sociales a:hover {
+  transform: scale(1.2);
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  border-radius: 5px;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.modal-content.bg-dark {
+  background-color: #1e1e2f !important;
+  color: white;
+}
+
+#modal-imagen {
+  border-radius: 10px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  main.container {
+    padding: 4rem 1rem;
+  }
+}

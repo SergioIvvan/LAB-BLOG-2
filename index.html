@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog Hollow Knight</title>
+
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg navbar-light bg-dark">
+      <div class="container">
+        <a class="navbar-brand">
+          <img src="logo_hollow_knight.png" alt="Logo Hollow Knight" class="center-logo" style="height:40px;">
+        </a>
+        <div class="">
+          <img src="Icono.png" alt="Personaje Hollow Knight" class="center-logo" style="height:40px;">
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarButtons" aria-controls="navbarButtons" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarButtons">
+          <div class="btn-group" role="group" aria-label="Botones de navegación">
+            <a href="index.html" class="btn btn-outline-info">Inicio</a>
+            <a href="about.html" class="btn btn-outline-info">¿Quiénes Somos?</a>
+            <a href="contacto.html" class="btn btn-outline-info">Contáctanos</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+</header>
+
+<main class="container my-4">
+
+  <!-- PERSONAJE -->
+  <section class="contenido mb-5">
+    <div class="row align-items-center">
+      <div class="col-md-8 texto">
+        <h2>¿Qué es Hollow Knight?</h2>
+        <p>Hollow Knight es un juego de acción y aventura en 2D, desarrollado por el estudio independiente Team Cherry. Se desarrolla en un vasto reino subterráneo llamado Hallownest, habitado por insectos y criaturas extrañas.</p>
+        <p>El juego destaca por su dificultad desafiante, arte visual dibujado a mano, música atmosférica y lore profundo.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <button class="btn btn-outline-primary" onclick="abrirModal('personajes')">Ver más sobre los Personajes</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="contenido invertido mb-5">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-8 texto">
+        <h2>Exploración y mapa</h2>
+        <p>Hallownest es un mundo interconectado lleno de zonas únicas como Greenpath, Deepnest, City of Tears y más. La exploración es clave, y cada rincón esconde secretos y desafíos.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <button class="btn btn-outline-primary" onclick="abrirModal('mapas')">Ver el mapa completo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JEFES -->
+  <section class="contenido mb-5">
+    <div class="row align-items-center">
+      <div class="col-md-8 texto">
+        <h2>Jefes memorables</h2>
+        <p>El juego presenta más de 40 jefes, cada uno con mecánicas únicas. Desde el ágil Hornet hasta el temible Radiance, los combates son intensos y gratificantes.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <button class="btn btn-outline-primary" onclick="abrirModal('jefes')">Conoce algunos de los Jefes</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<div class="modal fade" id="modal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalLabel"></h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body" id="modal-texto"></div>
+      <div class="modal-footer" id="modal-footer" style="justify-content: center; border-top: none;">
+        <img id="modal-imagen" src="" alt="Imagen informativa" style="max-width: 100%; border-radius: 10px; display:none;" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer-contenido bg-dark text-light py-4 mt-auto">
+  <div class="container text-center">
+    <p>&copy; 2025 Hollow Knight. Todos los derechos reservados.</p>
+    
+    <div class="d-flex justify-content-center gap-4 mb-3 lista-autores flex-wrap">
+      <p>Andrés Alfonso</p>
+      <p>Laura Báez</p>
+      <p>Sergio González</p>
+      <p>Natalia Guzmán</p>
+      <p>Nataly Ochoa</p>
+    </div>
+
+    <div class="datos mb-3">
+      <h3>HOLLOW KNIGHT</h3>
+      <p>hollow.knight@correo.com</p>
+    </div>
+
+    <ul class="redes-sociales list-inline">
+      <li class="list-inline-item"><a href="#"><i class="fa-brands fa-facebook fa-lg"></i></a></li>
+      <li class="list-inline-item"><a href="#"><i class="fa-brands fa-square-instagram fa-lg"></i></a></li>
+      <li class="list-inline-item"><a href="#"><i class="fa-brands fa-square-whatsapp fa-lg"></i></a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
